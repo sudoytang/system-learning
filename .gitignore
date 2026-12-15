@@ -1,0 +1,6 @@
+target/
+*.o
+*.out
+perf.data*
+__pycache__/
+/concurrent-computing/labs/01-interleavings/counter
