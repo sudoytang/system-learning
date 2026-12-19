@@ -1,0 +1,6 @@
+/counter
+/ticket
+/mcs
+/mcs-bench-*
+/false_sharing
+/lock_bench
