@@ -1,8 +1,23 @@
 # Learning progress
 
-**Paused after Concurrent Computing Lab 02.** Labs 01 and 02 are complete.
-Lab 03 (Peterson's algorithm) is deferred until the learner explicitly starts it.
-[Mini Tokio](mini-tokio/README.md) is still a dependency-free scaffold.
+**Paused after Mini Tokio Lab 01.** Concurrent Computing Labs 01 and 02 are complete.
+Next: Concurrent Computing Lab 03 (Peterson), pending explicit start.
+
+## Mini Tokio Lab 01
+
+- Reviewed lazy async bodies, executor polling and wake-driven scheduling.
+- [Challenge 1.2](mini-tokio/labs/01-future-and-poll/README.md) reviewed.
+  YieldOnce passed the two-poll test, formatting and strict Clippy checks.
+- Challenge 1.3 reviewed by reasoning. Identified a lost self-wake and
+  proposed recording notification during poll. No executor implemented.
+- Challenge 1.4 explained conceptually. No scheduler test was run.
+- Challenge 1.5 reviewed conceptually. The producer records each event before waking the task.
+- Challenge 1.6 reviewed. Constructed a lost wakeup under SeqCst by placing the poll before the increment.
+- Challenge 1.7 reviewed by reasoning. Both registration protocols work under SeqCst. Discussed fast-path cost and store buffering.
+- Challenge 1.8 reviewed conceptually. Covered cycle cleanup, retained wakers and the condition for ignoring late wakes.
+- Challenge 1.9.1 design reviewed. One mutex, take the waker and wake after unlocking.
+- Challenge 1.9.3 reviewed. Reentrant send regression, all other tests, formatting and strict Clippy passed.
+- Challenge 1.10 passed. Mutex ordering argument reviewed. The alternating-role race observed both allowed outcomes in 1,000 rounds. All six tests and formatting and strict Clippy checks passed.
 
 ## Session scope
 
